@@ -66,7 +66,6 @@ The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell 
   <img width="1600" height="738" alt="WhatsApp Image 2026-11-06 at 12 06 49 PM" src="https://github.com/user-attachments/assets/4473f801-3237-4984-8942-038a989b08a8" />
 
 
-
 ## Results:
 1. Successfully designed the 6T SRAM cell schematic using Synopsys EDA tools.
 2. Performed transient analysis, verifying the read and write operations of the SRAM cell.
